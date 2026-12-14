@@ -1,0 +1,4 @@
+.venv/
+NCERT_RAG_DATA/
+empty_data/
+__pycache__/
